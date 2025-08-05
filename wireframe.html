@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Food Ordering Wireframe</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header id="nav-placeholder"></header>
+    
+    <div class="spacer-small"></div>
+    <main>
+        <section class="intro">
+            <h1>Pet Food Ordering Wireframe</h1>
+            <p>This wireframe shows the complete user flow for the pet food ordering system.</p>
+            <div style="text-align: center; margin: 20px 0;">
+                <img src="Images/PetFoodOrderingWireframe.drawio.png" alt="Pet Food Ordering Wireframe" style="max-width: 100%; height: auto; border: 2px solid #8B4513; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+            </div>
+            <button class="selection-ok-button" onclick="location.href='index.html'" style="display: block; margin: 20px auto 0 auto;">Return Home</button>
+        </section>
+    </main>
+    
+    <div id="contact-placeholder"></div>
+    <div id="footer-placeholder"></div>
+    
+    <script>
+        fetch('nav.html')
+            .then(res => res.text())
+            .then(html => document.getElementById('nav-placeholder').innerHTML = html);
+        fetch('footer.html')
+            .then(res => res.text())
+            .then(html => document.getElementById('footer-placeholder').innerHTML = html);
+    </script>
+</body>
+</html>

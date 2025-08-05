@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Confirmation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="pet-selection-page">
+    <header id="nav-placeholder"></header>
+    
+    <div class="spacer-small"></div>
+    <main>
+        <section class="intro">
+            <h1>Order Confirmation</h1>
+            <p>Thank you for your order! Your payment has been processed successfully.</p>
+        </section>
+    </main>
+    
+    <section class="intro" style="border: none; box-shadow: none; background: transparent;">
+        <button class="selection-ok-button" onclick="location.href='wireframe.html'" style="display: block; margin: 0 auto; border: none; box-shadow: none;">See Wireframe Document</button>
+    </section>
+    
+    <div id="contact-placeholder"></div>
+    <div id="footer-placeholder"></div>
+    
+    <script>
+        fetch('nav-pet.html')
+            .then(res => res.text())
+            .then(html => document.getElementById('nav-placeholder').innerHTML = html);
+        fetch('footer.html')
+            .then(res => res.text())
+            .then(html => document.getElementById('footer-placeholder').innerHTML = html);
+    </script>
+</body>
+</html>

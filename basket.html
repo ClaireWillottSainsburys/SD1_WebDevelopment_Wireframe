@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basket</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="pet-selection-page">
+    <header id="nav-placeholder"></header>
+    
+    <div class="spacer-small"></div>
+    <main>
+        <section class="intro">
+            <h1>Basket</h1>
+            <p>Order Detail</p>
+            <div class="order-detail-list">
+                <div class="order-item">Item 1: Mr Rockerfella's food</div>
+                <div class="order-item">Item 2: Miss Pickes's food</div>
+                <div class="order-item">Item 3: Mr Burton's food</div>
+            </div>
+            <button class="selection-ok-button" onclick="location.href='checkout.html'">Checkout</button>
+        </section>
+    </main>
+    
+    <div id="contact-placeholder"></div>
+    <div id="footer-placeholder"></div>
+    
+    <script>
+        fetch('nav-pet.html')
+            .then(res => res.text())
+            .then(html => document.getElementById('nav-placeholder').innerHTML = html);
+        fetch('footer.html')
+            .then(res => res.text())
+            .then(html => document.getElementById('footer-placeholder').innerHTML = html);
+    </script>
+</body>
+</html>

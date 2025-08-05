@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="pet-selection-page">
+    <header id="nav-placeholder"></header>
+    
+    <div class="spacer-small"></div>
+    <main>
+        <section class="intro">
+            <h1>Payment Type</h1>
+            <p>Please choose a payment method:</p>
+            <div class="payment-selection-list">
+                <div class="payment-item">
+                    <input type="checkbox" id="payment-card" class="pet-toggle">
+                    <span>💳 Card</span>
+                </div>
+                <div class="payment-item">
+                    <input type="checkbox" id="payment-paypal" class="pet-toggle">
+                    <span>🅿️ PayPal</span>
+                </div>
+                <div class="payment-item">
+                    <input type="checkbox" id="payment-applepay" class="pet-toggle">
+                    <span> Apple Pay</span>
+                </div>
+                <div class="payment-item">
+                    <input type="checkbox" id="payment-googlepay" class="pet-toggle">
+                    <span>🅖 Google Pay</span>
+                </div>
+            </div>
+            <button class="selection-ok-button" onclick="location.href='confirmation.html'">OK</button>
+        </section>
+    </main>
+    
+    <div id="contact-placeholder"></div>
+    <div id="footer-placeholder"></div>
+    
+    <script>
+        fetch('nav-pet.html')
+            .then(res => res.text())
+            .then(html => document.getElementById('nav-placeholder').innerHTML = html);
+        fetch('footer.html')
+            .then(res => res.text())
+            .then(html => document.getElementById('footer-placeholder').innerHTML = html);
+    </script>
+</body>
+</html>
