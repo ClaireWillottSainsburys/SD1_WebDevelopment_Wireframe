@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Claire Willott</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header id="nav-placeholder"></header>
+      <div class="spacer-small"></div>
+    <main>
+        <section class="intro">
+            <h1 style="text-align: center;"><strong>About Me</strong></h1>
+            <p style="text-align: left;"><strong>Name:</strong> Claire Willott</p>
+            <p style="text-align: left;"><strong>Position:</strong> Associate Software Engineer at Sainsbury's</p>            
+            <p style="text-align: left;"><strong>Specialisation:</strong> I work in Team Eve where we develop containerised microservice architecture for the transfer of shipping data within Sainsbury's. I have worked on tickets to onboard all our repos to the software quality gate tool, created skeleton projects, and onboarded repositories to our CI/CD platform.</p>
+            <p style="text-align: left;"><strong>Work Style:</strong> I prefer working alone. I am more than happy to complete my own research and attempt new challenges independently before asking for help. I am good at my own time management and I like to set my own deadlines.</p>        </section>
+          <section class="intro">
+            <h2>My Hobbies</h2>
+            
+            <div class="content-section">
+                <p style="text-align: left;"><strong>🧶 Crochet:</strong> I enjoy making fun hats for new-born babies - I donate them to my local maternity ward.</p>
+            </div>
+
+            <div class="content-section">
+                <p style="text-align: left;"><strong>⚽ Football:</strong> My youngest daughter plays for a football team and I enjoy standing on the sidelines cheering her on!</p>
+            </div>
+            
+            <div class="content-section">
+                <p style="text-align: left;"><strong>✈️ Travel & Exploring:</strong> I enjoy going on holidays to new places</p>
+            </div>
+            
+            <div class="content-section">
+                <p style="text-align: left;"><strong>🐱 My Two Cats:</strong> Rollo: Our adventurous hunter who mostly gets his own 'treats' from the fields next to our house. Coco: The homegirl who prefers to be indoors and often 'helps' while I am working from home.</p>
+            </div>
+        </section>
+    </main>
+    
+    <div id="contact-placeholder"></div>
+    <div id="footer-placeholder"></div>
+    
+    <script>
+        fetch('nav.html')
+            .then(res => res.text())
+            .then(html => document.getElementById('nav-placeholder').innerHTML = html);
+        fetch('footer.html')
+            .then(res => res.text())
+            .then(html => document.getElementById('footer-placeholder').innerHTML = html);
+        fetch('contact.html')
+            .then(res => res.text())
+            .then(html => document.getElementById('contact-placeholder').innerHTML = html);
+    </script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Communication Style - Claire Willott</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header id="nav-placeholder"></header>
+    
+    <div class="spacer-small"></div>
+    <main>
+        <section class="intro">            <h1 style="text-align: center;"><strong>Communication Style</strong></h1>
+            <p style="text-align: left;">All communication tools have benefits - choosing the right one is important to get the right job done. Throughout the apprenceship I would like to be emailled by my training provider.</p>
+            
+            <div class="content-section">
+                <p style="text-align: left; color: black; font-weight: bold; margin-bottom: 10px; margin-top: 0;">🤝 F2F Team Meetings</p>
+                <p style="text-align: left;">Face to face team meetings have the intangible value of building relationships in a team. As my team mostly works remotely their value is not quanitifable but helps to build rapport and relationships.</p>
+            </div>
+            
+            <div class="content-section">
+                <p style="text-align: left; color: black; font-weight: bold; margin-bottom: 10px; margin-top: 0;">💬 Teams/Slack - chat</p>
+                <p style="text-align: left;">Great for quick messages that don't necessarily need an answer straight away. Good for transferring sections of one-time-use code.</p>
+            </div>
+            
+            <div class="content-section">
+                <p style="text-align: left; color: black; font-weight: bold; margin-bottom: 10px; margin-top: 0;">📧 Email</p>
+                <p style="text-align: left;">Good for mass communication and delivering formal information one way to people.</p>
+            </div>
+            
+            <div class="content-section">
+                <p style="text-align: left; color: black; font-weight: bold; margin-bottom: 10px; margin-top: 0;">📹 Teams/Slack - video call</p>
+                <p style="text-align: left;">A good collaboration tool that allows 2 or more people to work together.</p>
+            </div>
+        </section>
+        
+    </main>
+    
+    <div id="contact-placeholder"></div>
+    <div id="footer-placeholder"></div>
+      <script>
+        fetch('nav.html')
+            .then(res => res.text())
+            .then(html => document.getElementById('nav-placeholder').innerHTML = html);
+        fetch('footer.html')
+            .then(res => res.text())
+            .then(html => document.getElementById('footer-placeholder').innerHTML = html);
+    </script>
+</body>
+</html>

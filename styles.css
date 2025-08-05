@@ -1,0 +1,483 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    padding-top: 80px;
+    background-color: white;
+    color: black;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+h1, h2, h3 {
+    color: #6B46C1;
+    text-align: center;
+}
+
+a {
+    color: rgb(81, 187, 190);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: rgb(229, 45, 77);
+}
+
+section {
+    margin: 20px auto;
+    padding: 20px;
+    width: 800px; 
+    max-width: 800px;
+    min-height: 200px; 
+    background-color: white;
+    color: black;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border: 2px solid #6B46C1;
+    display: block;
+    box-sizing: border-box;
+}
+
+section h1, section h2, section h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+section p {
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+section ul {
+    margin-top: 0;
+    margin-bottom: 15px;
+    padding-left: 20px;
+}
+
+section li {
+    margin-bottom: 10px;
+}
+
+section.profile {
+    max-width: 800px; 
+    margin: 20px auto; 
+    padding-left: 20px;
+    background-color: white;    color: black;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border: 2px solid #6B46C1;
+    display: block;
+}
+
+section.profile .profile-details {
+    text-align: left;
+}
+
+ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+button {
+    background-color: rgb(46, 94, 170);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: rgb(229, 45, 77);
+}
+
+nav {
+    background-color: white;
+    padding: 1rem;
+    text-align: center;
+    border-bottom: 2px solid #6B46C1;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    z-index: 1000;
+    box-sizing: border-box;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 1rem;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    border: 2px solid #6B46C1;
+    transition: all 0.3s ease;
+    background-color: #6B46C1;
+}
+
+nav a:hover {
+    background-color: white;
+    color: #6B46C1;
+    text-decoration: none;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+main h2 {
+    color: #6B46C1;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+main p {
+    margin-top: 0;    margin-bottom: 15px;
+}
+
+.contact-section {
+    margin: 20px auto !important;
+    text-align: center;
+    width: 800px;
+    max-width: 800px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border: 2px solid #6B46C1;
+    display: block !important;
+    box-sizing: border-box;
+}
+
+.contact-section h2 {
+    color: #6B46C1;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.contact-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 1rem;
+}
+
+.contact-btn {
+    background-color: white;
+    color: #6B46C1;
+    padding: 0.75rem 1.5rem;
+    border: 2px solid #6B46C1;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.contact-btn:hover {
+    background-color: #6B46C1;
+    color: white;
+    text-decoration: none;
+}
+
+footer {
+    background-color: white;
+    color: #6B46C1;
+    text-align: center;
+    padding: 1rem;
+    margin-top: auto;
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.9em;
+}
+
+.profile-picture img {
+    width: 350px;
+    height: auto;
+}
+
+.profile-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    text-align: left;
+    max-width: 100%;
+}
+
+.profile-picture {
+    flex-shrink: 0;
+}
+
+.profile-details {
+    flex-grow: 1;
+}
+
+.additional-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-top: 20px;
+}
+
+.style-of-working, .hobbies {
+    flex: 1;
+    margin: 0 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.hobbies, .style-of-working {
+    text-align: left;
+}
+
+.gallery-images {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.gallery-images img {
+    width: 200px;
+    height: auto;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.gallery-images img:nth-child(1),
+.gallery-images img:nth-child(3) {
+    width: 250px;
+}
+
+.communication-style {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: transparent;
+    border-left: none;
+    font-style: normal;
+}
+
+.contact-icons {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.contact-icon {
+    display: inline-block;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    text-decoration: none;
+}
+
+.contact-icon img {
+    width: 50px;
+    height: 50px;
+    filter: brightness(0) saturate(100%) invert(24%) sepia(51%) saturate(2878%) hue-rotate(244deg) brightness(90%) contrast(92%);
+    transition: filter 0.3s ease, transform 0.3s ease;
+}
+
+.contact-icon:hover img {
+    filter: brightness(0) saturate(100%) invert(15%) sepia(88%) saturate(5718%) hue-rotate(244deg) brightness(90%) contrast(92%);
+    transform: scale(1.1);
+}
+
+.contact-icon:last-child {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.contact-icon:last-child:hover {
+    opacity: 0.5;
+    transform: none;
+}
+
+.intro-section {
+    max-width: 800px; 
+    margin: 20px auto; 
+    padding: 20px;
+    background-color: white;
+    color: black;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border: 2px solid #6B46C1;
+    text-align: center;
+    display: block;
+}
+
+.intro-section h1, .intro-section h2, .intro-section h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.intro-section p {
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.spacer-small {
+    height: 0.5rem;
+}
+
+.navigation-help {
+    text-align: left;
+}
+
+.navigation-help h2 {
+    text-align: center;
+    color: #6B46C1;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.navigation-help ul {
+    text-align: left;
+    margin-top: 0;
+    margin-bottom: 15px;
+    padding-left: 20px;
+}
+
+.navigation-help li {
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.navigation-help a {
+    color: #6B46C1;
+    text-decoration: none;
+}
+
+.navigation-help a:hover {
+    color: #6B46C1;
+    text-decoration: underline;
+}
+
+.profile-content h2, .profile-content h3 {
+    color: #6B46C1;
+    text-align: left;
+}
+
+.profile-content ul {
+    margin-left: 1.5rem;
+}
+
+.content-section {
+    margin-bottom: 35px;
+}
+
+.stage-header {
+    text-align: center;
+    color: black;
+    font-weight: bold;
+    margin-bottom: 10px;
+    margin-top: 0;
+}
+
+.body-text {
+    margin: 0;
+    text-align: justify;
+}
+
+.body-text-spaced {
+    margin: 10px 0 0 0;
+    text-align: justify;
+}
+
+.justified-list {
+    text-align: justify;
+    margin: 10px 0;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding-top: 90px;
+    }
+    
+    section, .contact-section {
+        width: 90%;
+        max-width: 90%;
+        margin: 10px auto;
+        padding: 15px;
+    }
+    
+    nav a {
+        margin: 0 0.5rem;
+        padding: 0.4rem 0.8rem;
+        font-size: 0.9rem;
+    }
+      .contact-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .contact-btn {
+        width: 80%;
+        max-width: 250px;
+    }
+    
+    .contact-icons {
+        gap: 30px;
+    }
+    
+    .contact-icon img {
+        width: 45px;
+        height: 45px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding-top: 120px;
+    }
+    
+    section, .contact-section {
+        width: 95%;
+        max-width: 95%;
+        padding: 10px;
+    }
+    
+    nav {
+        padding: 0.5rem;
+    }
+    
+    nav a {
+        display: block;
+        margin: 0.2rem 0;
+        padding: 0.5rem;
+    }
+    
+    h1 {
+        font-size: 1.5rem;
+    }
+      .contact-btn {
+        width: 90%;
+    }
+    
+    .contact-icons {
+        gap: 25px;
+    }
+    
+    .contact-icon img {
+        width: 40px;
+        height: 40px;
+    }
+}

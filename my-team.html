@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Team - Team Eve</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header id="nav-placeholder"></header>
+    
+    <div class="spacer-small"></div>
+    <main>
+        <section class="intro">
+            <h1>Software Development Team Roles and Responsibilities</h1>
+            
+            <div class="content-section">
+                <p class="stage-header">My Role - Associate Engineer</p>
+                <p class="body-text">As an Associate Engineer at the start of my career, I am focused on learning new skills, the technology environment of Sainsbury's and how I am going to fit it. My responsibilities include:</p>
+                
+                <ul class="justified-list">
+                    <li>Supporting software development by writing and testing code</li>
+                    <li>Troubleshooting technical issues and debugging errors</li>
+                    <li>Learning from by reviewing code, shadowing senior and more experience staff</li>
+                </ul>
+                
+            </div>
+
+            <div class="content-section">
+                <p class="stage-header">Senior Software Engineer - Phil</p>
+                <p class="body-text">Phil, a Senior Software Engineer, plays a leadership role in Team Eve. Phil's key responsibilities include:</p>
+                
+                <ul class="justified-list">
+                    <li>Leading software design and architecture discussions with full knowledge of the Sainsbury's Engineering Guide and standards</li>
+                    <li>Leading Scrum artifacts such as backlog refinement and sprint reviews</li>
+                    <li>Reviewing code written by other team members </li>
+                    <li>Writing and reviewing complex code to ensure efficiency and maintainability</li>
+                    <li>Providing mentorship and guidance to new engineers like myself</li>
+                </ul>
+           </div>
+
+            <div class="content-section">
+                <p class="stage-header">Software Tester - Jeevi</p>
+                <p class="body-text">Jeevi is a Software Tester responsible for ensuring our applications are high-quality and run as per the project design. Key tasks include:</p>
+                
+                <ul class="justified-list">
+                    <li>Writing and executing Automatic Test Suite (ATS) repositories that test new projects for functional, performance, and security.</li>
+                    <li>Ensuring the ATS repositories are onboarded to our CI-CD framework</li>
+                    <li>Collaborating with engineers to identify and fix bugs early in development</li>
+                    <li>Validating that the software meets business requirements before release</li>
+                </ul>
+          </div>
+
+            <div class="content-section">
+                <p class="stage-header">Business Analyst - Dan</p>
+                <p class="body-text">Dan, as a Business Analyst (BA) and his position bridges the gap between business needs and technical implementation. His responsibilities include:</p>
+                
+                <ul class="justified-list">
+                    <li>Gathering and analyzing project requirements from stakeholders</li>
+                    <li>Translating business goals into clear documentation which has company-wide visibility</li>
+                    <li>Supporting product owners and engineers in refining project scope</li>
+                    <li>Acting as a liason netween Team Eve and other technical/non-technical teams</li>
+                </ul>
+                
+            </div>
+
+            <div class="content-section">
+                <p class="stage-header">Engineers - Saif, Andi, and Ajay</p>
+                <p class="body-text">Saif, Andi, and Ajay are engineers who work alongside me in the development process. Their responsibilities include:</p>
+                
+                <ul class="justified-list">
+                    <li>Designing and implementing new projects and features</li>
+                    <li>Debugging and resolving issues found in testing</li>
+                    <li>Collaborating with testers and business analysts to ensure smooth project execution</li>
+                    <li>Improving system performance and scalability through best practices</li>
+                </ul>
+             </div>
+
+            <div class="content-section">
+                <p class="stage-header">Reflections & Takeaways</p>
+                <p class="body-text">Having a clear undserstanding of where everyone's roles sit within Team Eve and the larger Sainbury's Tech team as a whole has helped me see the bigger picture of the mosaic that is Sainbury's tech. Each team is different but when you step back and look at the whole picture everything fits together.</p>
+            </div>
+        </section>
+    </main>
+    
+    <div id="contact-placeholder"></div>
+    <div id="footer-placeholder"></div>
+    
+    <script>        fetch('nav.html')
+            .then(res => res.text())
+            .then(html => document.getElementById('nav-placeholder').innerHTML = html);
+        fetch('footer.html')
+            .then(res => res.text())
+            .then(html => document.getElementById('footer-placeholder').innerHTML = html);
+        fetch('contact.html')
+            .then(res => res.text())
+            .then(html => document.getElementById('contact-placeholder').innerHTML = html);
+    </script>
+</body>
+</html>
